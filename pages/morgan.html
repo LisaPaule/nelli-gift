@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A message from Morgan — for Nelli</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --crimson: #f21414;
+        --burnt-red: #a61c1c;
+        --teal-blue: #053c56;
+        --forest-teal: #0e5a50;
+        --sage: #7fa58a;
+        --ivory: #f4f1e8;
+        --amber: #c8702a;
+        --amber-light: #e8a96a;
+        --amber-pale: #f5e6d0;
+        --brown: #5c3a1e;
+        --brown-light: #8b5e3c;
+        --cork: #b8956a;
+        --cork-dark: #9a7a52;
+        --paper: #f7f2e8;
+        --paper-dark: #ede5d5;
+        --paper-darker: #ddd3be;
+        --ink: #2c2018;
+        --ink-light: #4a3728;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        background-color: var(--cork);
+        background-image: radial-gradient(
+            ellipse at 20% 20%,
+            rgba(90, 58, 28, 0.2) 0%,
+            transparent 55%
+          ),
+          radial-gradient(
+            ellipse at 80% 80%,
+            rgba(90, 58, 28, 0.15) 0%,
+            transparent 50%
+          ),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%23B8956A'/%3E%3Ccircle cx='1' cy='1' r='0.6' fill='%23A8855A' opacity='0.4'/%3E%3Ccircle cx='3' cy='3' r='0.5' fill='%23C8A57A' opacity='0.3'/%3E%3Ccircle cx='3' cy='1' r='0.3' fill='%239A7A52' opacity='0.25'/%3E%3C/svg%3E");
+        font-family: "Courier Prime", monospace;
+        color: var(--ink);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 1rem 5rem;
+      }
+
+      /* ── BACK LINK ── */
+      .back-link {
+        align-self: flex-start;
+        font-family: "Courier Prime", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--cork-dark);
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-bottom: 2rem;
+        transition: color 0.2s;
+      }
+      .back-link:hover {
+        color: var(--ink);
+      }
+      .back-link::before {
+        content: "←";
+        font-size: 0.9rem;
+      }
+
+      /* ── LETTER SHEET ── */
+      .letter {
+        background: var(--paper);
+        max-width: 560px;
+        width: 100%;
+        padding: 2.5rem 2.25rem 2rem;
+        box-shadow: 4px 6px 20px rgba(92, 58, 30, 0.28),
+          0 1px 4px rgba(0, 0, 0, 0.1);
+        position: relative;
+        animation: letterIn 0.55s ease both;
+      }
+
+      @keyframes letterIn {
+        from {
+          opacity: 0;
+          transform: translateY(28px) rotate(-0.8deg);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) rotate(-0.3deg);
+        }
+      }
+
+      /* ruled lines underneath */
+      .letter::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          transparent,
+          transparent 31px,
+          rgba(184, 149, 106, 0.18) 31px,
+          rgba(184, 149, 106, 0.18) 32px
+        );
+        pointer-events: none;
+      }
+
+      /* red margin line */
+      .letter::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 3.5rem;
+        width: 1px;
+        background: rgba(161, 28, 28, 0.15);
+        pointer-events: none;
+      }
+
+      /* torn top */
+      .torn-top {
+        position: absolute;
+        top: -9px;
+        left: 0;
+        right: 0;
+        height: 10px;
+        background: var(--paper);
+        clip-path: polygon(
+          0% 100%,
+          1% 20%,
+          3% 80%,
+          5% 10%,
+          7% 70%,
+          9% 30%,
+          11% 85%,
+          13% 15%,
+          15% 75%,
+          17% 25%,
+          19% 80%,
+          21% 20%,
+          23% 90%,
+          25% 5%,
+          27% 75%,
+          29% 30%,
+          31% 85%,
+          33% 10%,
+          35% 70%,
+          37% 25%,
+          39% 80%,
+          41% 15%,
+          43% 75%,
+          45% 30%,
+          47% 90%,
+          49% 5%,
+          51% 80%,
+          53% 20%,
+          55% 85%,
+          57% 10%,
+          59% 70%,
+          61% 30%,
+          63% 80%,
+          65% 15%,
+          67% 75%,
+          69% 25%,
+          71% 85%,
+          73% 10%,
+          75% 75%,
+          77% 30%,
+          79% 80%,
+          81% 20%,
+          83% 85%,
+          85% 5%,
+          87% 75%,
+          89% 25%,
+          91% 80%,
+          93% 15%,
+          95% 70%,
+          97% 30%,
+          99% 85%,
+          100% 100%
+        );
+      }
+
+      /* ── LETTER HEADER ── */
+      .letter-date {
+        font-family: "Courier Prime", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        color: var(--cork-dark);
+        text-align: right;
+        margin-bottom: 1.5rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .letter-salutation {
+        font-family: "Caveat", cursive;
+        font-size: 1.9rem;
+        font-weight: 600;
+        color: var(--ink);
+        margin-bottom: 0.25rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .letter-from {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 0.85rem;
+        color: var(--brown-light);
+        margin-bottom: 1.5rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .letter-from .animal {
+        color: var(--amber);
+      }
+
+      /* photo */
+      .letter-photo {
+        float: right;
+        margin: 0 0 1rem 1.25rem;
+        width: 110px;
+        height: 130px;
+        background: var(--paper-dark);
+        border: 1px solid var(--paper-darker);
+        overflow: hidden;
+        position: relative;
+        box-shadow: 2px 2px 6px rgba(92, 58, 30, 0.2);
+        z-index: 1;
+      }
+
+      .letter-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: sepia(0.3) contrast(1.05);
+      }
+
+      .photo-placeholder-sm {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        color: var(--paper-darker);
+      }
+
+      .photo-placeholder-sm svg {
+        width: 32px;
+        height: 32px;
+        stroke: var(--paper-darker);
+      }
+      .photo-placeholder-sm span {
+        font-size: 0.5rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        text-align: center;
+        padding: 0 4px;
+      }
+
+      /* ── CASSETTE SECTION ── */
+      .cassette-section {
+        clear: both;
+        margin: 1.5rem 0 1rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .cassette-label-text {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 0.85rem;
+        color: var(--brown-light);
+        text-align: center;
+        margin-bottom: 0.75rem;
+      }
+
+      /* The cassette itself — warmer palette */
+      .cassette {
+        width: 300px;
+        margin: 0 auto 1rem;
+        cursor: pointer;
+        display: block;
+        transition: transform 0.2s;
+      }
+
+      .cassette:hover {
+        transform: scale(1.02);
+      }
+
+      .cassette svg {
+        width: 100%;
+        height: auto;
+        display: block;
+        filter: drop-shadow(0 3px 10px rgba(92, 58, 30, 0.3));
+      }
+
+      .reel-left,
+      .reel-right {
+        transform-origin: center;
+        transform-box: fill-box;
+      }
+      .reel-left.spinning,
+      .reel-right.spinning {
+        animation: spinReel 1.1s linear infinite;
+      }
+      @keyframes spinReel {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* progress */
+      .progress-wrap {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-bottom: 0.75rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .time-label {
+        font-family: "Courier Prime", monospace;
+        font-size: 0.65rem;
+        color: var(--cork-dark);
+        min-width: 32px;
+      }
+
+      input[type="range"].progress-bar {
+        flex: 1;
+        -webkit-appearance: none;
+        height: 3px;
+        background: var(--paper-darker);
+        border-radius: 2px;
+        cursor: pointer;
+        outline: none;
+      }
+
+      input[type="range"].progress-bar::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 13px;
+        height: 13px;
+        border-radius: 50%;
+        background: var(--amber);
+        cursor: pointer;
+      }
+
+      input[type="range"].progress-bar::-moz-range-thumb {
+        width: 13px;
+        height: 13px;
+        border-radius: 50%;
+        background: var(--amber);
+        border: none;
+        cursor: pointer;
+      }
+
+      /* controls */
+      .controls {
+        display: flex;
+        justify-content: center;
+        gap: 0.6rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .ctrl-btn {
+        background: transparent;
+        color: var(--ink-light);
+        border: 1px solid var(--paper-darker);
+        padding: 0.45rem 1.2rem;
+        font-family: "Courier Prime", monospace;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background 0.15s, border-color 0.15s;
+      }
+
+      .ctrl-btn:hover {
+        background: var(--paper-dark);
+        border-color: var(--cork);
+      }
+
+      .ctrl-btn.play-pause {
+        background: var(--amber);
+        border-color: var(--amber);
+        color: var(--paper);
+        min-width: 110px;
+      }
+
+      .ctrl-btn.play-pause:hover {
+        background: var(--brown-light);
+        border-color: var(--brown-light);
+      }
+
+      audio {
+        display: none;
+      }
+
+      /* ── LETTER BODY ── */
+      .letter-body {
+        margin-top: 1.5rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      .letter-body p {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 0.9rem;
+        line-height: 2;
+        color: var(--ink-light);
+        margin-bottom: 0.5rem;
+      }
+
+      /* optional written note */
+      .written-note {
+        margin-top: 1rem;
+        padding: 0.75rem 1rem;
+        background: var(--amber-pale);
+        border-left: 2px solid var(--amber-light);
+        font-family: "Caveat", cursive;
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--ink);
+      }
+
+      .written-note .note-from {
+        display: block;
+        font-family: "Courier Prime", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--cork-dark);
+        margin-bottom: 0.3rem;
+      }
+
+      /* ── TINY CLASSIFIED NOD ── */
+      .classified-whisper {
+        margin-top: 1.75rem;
+        padding-top: 0.75rem;
+        border-top: 1px dashed var(--paper-darker);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+      }
+
+      .classified-whisper span {
+        font-family: "Courier Prime", monospace;
+        font-size: 0.55rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--paper-darker);
+      }
+
+      .tiny-stamp {
+        font-family: "Courier Prime", monospace;
+        font-size: 0.55rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--burnt-red);
+        border: 1px solid var(--burnt-red);
+        padding: 0.1rem 0.35rem;
+        transform: rotate(4deg);
+        opacity: 0.5;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="back-link" href="../index.html">back to all messages</a>
+
+    <div class="letter">
+      <div class="torn-top"></div>
+
+      <p class="letter-date">summer 2026 — göttingen</p>
+
+      <h1 class="letter-salutation">dear Nelli,</h1>
+      <p class="letter-from">
+        a voice message from <strong>Morgan</strong>
+        <span class="animal">— the silver fox</span>
+      </p>
+
+      <!-- Photo (float right) -->
+      <div class="letter-photo">
+        <!-- Replace with: <img src="../assets/photos/morgan.jpg" alt="Morgan" /> -->
+        <div class="photo-placeholder-sm">
+          <svg
+            viewBox="0 0 48 48"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              x="4"
+              y="8"
+              width="40"
+              height="32"
+              rx="2"
+              stroke-width="1.5"
+            />
+            <circle cx="18" cy="20" r="5" stroke-width="1.5" />
+            <path
+              d="M4 36l10-10 8 8 6-6 16 12"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>photo or spirit animal</span>
+        </div>
+      </div>
+
+      <!-- ── CASSETTE PLAYER ── -->
+      <div class="cassette-section">
+        <p class="cassette-label-text">press play to hear from her</p>
+
+        <div
+          class="cassette"
+          id="cassette"
+          onclick="togglePlay()"
+          title="play / pause"
+        >
+          <svg
+            viewBox="0 0 300 168"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="Cassette tape"
+          >
+            <!-- body — warm brown tones -->
+            <rect
+              x="3"
+              y="18"
+              width="294"
+              height="142"
+              rx="12"
+              fill="#3D2410"
+              stroke="#5C3A1E"
+              stroke-width="1.5"
+            />
+
+            <!-- label — ivory paper -->
+            <rect x="26" y="30" width="248" height="76" rx="5" fill="#F5EDD8" />
+
+            <!-- label text -->
+            <text
+              x="150"
+              y="52"
+              text-anchor="middle"
+              font-family="'Caveat', cursive"
+              font-size="14"
+              fill="#2C2018"
+              font-weight="700"
+              letter-spacing="1"
+            >
+              for Nelli
+            </text>
+            <text
+              x="150"
+              y="67"
+              text-anchor="middle"
+              font-family="'Courier Prime', monospace"
+              font-size="7.5"
+              fill="#8B5E3C"
+              letter-spacing="2"
+            >
+              a message from Morgan
+            </text>
+
+            <!-- small decorative lines on label -->
+            <line
+              x1="60"
+              y1="78"
+              x2="240"
+              y2="78"
+              stroke="#DDD3BE"
+              stroke-width="0.8"
+            />
+            <line
+              x1="80"
+              y1="86"
+              x2="220"
+              y2="86"
+              stroke="#DDD3BE"
+              stroke-width="0.8"
+              opacity="0.6"
+            />
+            <line
+              x1="100"
+              y1="94"
+              x2="200"
+              y2="94"
+              stroke="#DDD3BE"
+              stroke-width="0.8"
+              opacity="0.4"
+            />
+
+            <!-- tape window -->
+            <rect
+              x="84"
+              y="74"
+              width="132"
+              height="30"
+              rx="4"
+              fill="#1A0C04"
+              stroke="#5C3A1E"
+              stroke-width="1"
+            />
+
+            <!-- tape line -->
+            <path
+              d="M84 89 Q150 96 216 89"
+              stroke="#9A7A52"
+              stroke-width="0.8"
+              fill="none"
+              stroke-dasharray="3 2"
+            />
+
+            <!-- REEL LEFT -->
+            <g class="reel-left" id="reelLeft">
+              <circle
+                cx="94"
+                cy="126"
+                r="25"
+                fill="#1A0C04"
+                stroke="#5C3A1E"
+                stroke-width="1.2"
+              />
+              <circle
+                cx="94"
+                cy="126"
+                r="8"
+                fill="#3D2410"
+                stroke="#9A7A52"
+                stroke-width="0.8"
+              />
+              <!-- spokes -->
+              <line
+                x1="94"
+                y1="101"
+                x2="94"
+                y2="118"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="94"
+                y1="134"
+                x2="94"
+                y2="151"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="69"
+                y1="126"
+                x2="86"
+                y2="126"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="102"
+                y1="126"
+                x2="119"
+                y2="126"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="76"
+                y1="109"
+                x2="88"
+                y2="120"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="100"
+                y1="132"
+                x2="112"
+                y2="143"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="112"
+                y1="109"
+                x2="100"
+                y2="120"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="88"
+                y1="132"
+                x2="76"
+                y2="143"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+            </g>
+
+            <!-- REEL RIGHT -->
+            <g class="reel-right" id="reelRight">
+              <circle
+                cx="206"
+                cy="126"
+                r="25"
+                fill="#1A0C04"
+                stroke="#5C3A1E"
+                stroke-width="1.2"
+              />
+              <circle
+                cx="206"
+                cy="126"
+                r="8"
+                fill="#3D2410"
+                stroke="#9A7A52"
+                stroke-width="0.8"
+              />
+              <line
+                x1="206"
+                y1="101"
+                x2="206"
+                y2="118"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="206"
+                y1="134"
+                x2="206"
+                y2="151"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="181"
+                y1="126"
+                x2="198"
+                y2="126"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="214"
+                y1="126"
+                x2="231"
+                y2="126"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="188"
+                y1="109"
+                x2="200"
+                y2="120"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="212"
+                y1="132"
+                x2="224"
+                y2="143"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="224"
+                y1="109"
+                x2="212"
+                y2="120"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+              <line
+                x1="200"
+                y1="132"
+                x2="188"
+                y2="143"
+                stroke="#9A7A52"
+                stroke-width="1.2"
+              />
+            </g>
+
+            <!-- screws -->
+            <circle
+              cx="16"
+              cy="32"
+              r="5"
+              fill="#1A0C04"
+              stroke="#5C3A1E"
+              stroke-width="0.8"
+            />
+            <circle
+              cx="284"
+              cy="32"
+              r="5"
+              fill="#1A0C04"
+              stroke="#5C3A1E"
+              stroke-width="0.8"
+            />
+            <circle
+              cx="16"
+              cy="152"
+              r="5"
+              fill="#1A0C04"
+              stroke="#5C3A1E"
+              stroke-width="0.8"
+            />
+            <circle
+              cx="284"
+              cy="152"
+              r="5"
+              fill="#1A0C04"
+              stroke="#5C3A1E"
+              stroke-width="0.8"
+            />
+
+            <!-- centre guide -->
+            <rect
+              x="143"
+              y="120"
+              width="14"
+              height="10"
+              rx="2"
+              fill="#3D2410"
+              stroke="#9A7A52"
+              stroke-width="0.8"
+            />
+
+            <!-- status text -->
+            <text
+              x="150"
+              y="163"
+              text-anchor="middle"
+              font-family="'Courier Prime', monospace"
+              font-size="6.5"
+              fill="#9A7A52"
+              letter-spacing="2"
+              id="cassetteStatus"
+            >
+              [ tap to play ]
+            </text>
+          </svg>
+        </div>
+
+        <!-- progress -->
+        <div class="progress-wrap">
+          <span class="time-label" id="timeElapsed">0:00</span>
+          <input
+            type="range"
+            class="progress-bar"
+            id="progressBar"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+          />
+          <span class="time-label" id="timeDuration">0:00</span>
+        </div>
+
+        <!-- controls -->
+        <div class="controls">
+          <button class="ctrl-btn" onclick="skipBack()">← 10s</button>
+          <button
+            class="ctrl-btn play-pause"
+            id="playPauseBtn"
+            onclick="togglePlay()"
+          >
+            ▶ play
+          </button>
+          <button class="ctrl-btn" onclick="skipForward()">10s →</button>
+        </div>
+
+        <!-- Audio element — update src when ready -->
+        <!-- <audio id="audio" src="../assets/audio/morgan.mp3"></audio> -->
+        <audio id="audio" src=""></audio>
+      </div>
+
+      <!-- Optional written note from the friend -->
+      <div class="written-note">
+        <span class="note-from">// a note from Morgan //</span>
+        [A short written note can go here if Morgan wants to add one — a
+        sentence, a quote, whatever feels right.]
+      </div>
+
+      <!-- Tiny classified nod — subtle, one line -->
+      <div class="classified-whisper">
+        <span>transmission ref: morgan — op-nelli-2025</span>
+        <span class="tiny-stamp">for her ears only</span>
+      </div>
+    </div>
+
+    <script>
+      const audio = document.getElementById("audio");
+      const btn = document.getElementById("playPauseBtn");
+      const bar = document.getElementById("progressBar");
+      const elapsed = document.getElementById("timeElapsed");
+      const duration = document.getElementById("timeDuration");
+      const reelL = document.getElementById("reelLeft");
+      const reelR = document.getElementById("reelRight");
+      const status = document.getElementById("cassetteStatus");
+      let isPlaying = false;
+
+      function fmt(s) {
+        const m = Math.floor(s / 60);
+        return `${m}:${Math.floor(s % 60)
+          .toString()
+          .padStart(2, "0")}`;
+      }
+
+      function setReels(on) {
+        reelL.classList.toggle("spinning", on);
+        reelR.classList.toggle("spinning", on);
+        status.textContent = on ? "[ ♫ playing ]" : "[ tap to play ]";
+      }
+
+      function togglePlay() {
+        if (!audio.src || audio.networkState === 3) {
+          isPlaying = !isPlaying;
+          btn.textContent = isPlaying ? "◼ pause" : "▶ play";
+          setReels(isPlaying);
+          return;
+        }
+        audio.paused ? audio.play() : audio.pause();
+      }
+
+      audio.addEventListener("play", () => {
+        isPlaying = true;
+        btn.textContent = "◼ pause";
+        setReels(true);
+      });
+      audio.addEventListener("pause", () => {
+        isPlaying = false;
+        btn.textContent = "▶ play";
+        setReels(false);
+      });
+      audio.addEventListener("ended", () => {
+        isPlaying = false;
+        btn.textContent = "▶ play";
+        setReels(false);
+        bar.value = 0;
+      });
+
+      audio.addEventListener("timeupdate", () => {
+        if (audio.duration) {
+          bar.value = (audio.currentTime / audio.duration) * 100;
+          elapsed.textContent = fmt(audio.currentTime);
+        }
+      });
+
+      audio.addEventListener("loadedmetadata", () => {
+        duration.textContent = fmt(audio.duration);
+      });
+      bar.addEventListener("input", () => {
+        if (audio.duration)
+          audio.currentTime = (bar.value / 100) * audio.duration;
+      });
+
+      function skipBack() {
+        audio.currentTime = Math.max(0, audio.currentTime - 10);
+      }
+      function skipForward() {
+        audio.currentTime = Math.min(
+          audio.duration || 0,
+          audio.currentTime + 10
+        );
+      }
+    </script>
+  </body>
+</html>
