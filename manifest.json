@@ -1,0 +1,15 @@
+{
+  "name": "for Nelli",
+  "short_name": "for Nelli",
+  "description": "Voice messages from the people who love you.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#B8956A",
+  "theme_color": "#24547d",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

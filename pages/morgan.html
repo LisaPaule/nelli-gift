@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>A message from Morgan — for Nelli</title>
+    <title>A message from Morgan</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap"
       rel="stylesheet"
@@ -65,7 +65,7 @@
         font-size: 0.7rem;
         letter-spacing: 0.12em;
         text-transform: uppercase;
-        color: var(--cork-dark);
+        color: var(--burnt-red);
         text-decoration: none;
         display: flex;
         align-items: center;
@@ -488,6 +488,20 @@
         transform: rotate(4deg);
         opacity: 0.5;
       }
+
+      .photo-and-note {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        align-items: flex-start;
+        position: relative;
+        z-index: 1;
+      }
+
+      .photo-and-note .written-note {
+        flex: 1;
+        margin-top: 0;
+      }
     </style>
   </head>
   <body>
@@ -498,45 +512,21 @@
 
       <p class="letter-date">summer 2026 — göttingen</p>
 
-      <h1 class="letter-salutation">dear Nelli,</h1>
-      <p class="letter-from">
-        a voice message from <strong>Morgan</strong>
-        <span class="animal">— the silver fox</span>
-      </p>
+      <h1 class="letter-salutation">Dear Nelli,</h1>
 
-      <!-- Photo (float right) -->
-      <div class="letter-photo">
-        <!-- Replace with: <img src="../assets/photos/morgan.jpg" alt="Morgan" /> -->
-        <div class="photo-placeholder-sm">
-          <svg
-            viewBox="0 0 48 48"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <rect
-              x="4"
-              y="8"
-              width="40"
-              height="32"
-              rx="2"
-              stroke-width="1.5"
-            />
-            <circle cx="18" cy="20" r="5" stroke-width="1.5" />
-            <path
-              d="M4 36l10-10 8 8 6-6 16 12"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-          </svg>
-          <span>photo or spirit animal</span>
+      <div class="photo-and-note">
+        <div class="letter-photo">
+          <img src="../assets/photos/morgan.jpg" alt="Morgan" />
+        </div>
+        <div class="written-note">
+          <span class="note-from">// from Morgan //</span>
+          "Never put off for tomorrow what can be done today." - Master Wu,
+          Ninjago
         </div>
       </div>
 
       <!-- ── CASSETTE PLAYER ── -->
       <div class="cassette-section">
-        <p class="cassette-label-text">press play to hear from her</p>
-
         <div
           class="cassette"
           id="cassette"
@@ -575,17 +565,6 @@
               letter-spacing="1"
             >
               for Nelli
-            </text>
-            <text
-              x="150"
-              y="67"
-              text-anchor="middle"
-              font-family="'Courier Prime', monospace"
-              font-size="7.5"
-              fill="#8B5E3C"
-              letter-spacing="2"
-            >
-              a message from Morgan
             </text>
 
             <!-- small decorative lines on label -->
@@ -851,20 +830,6 @@
               stroke="#9A7A52"
               stroke-width="0.8"
             />
-
-            <!-- status text -->
-            <text
-              x="150"
-              y="163"
-              text-anchor="middle"
-              font-family="'Courier Prime', monospace"
-              font-size="6.5"
-              fill="#9A7A52"
-              letter-spacing="2"
-              id="cassetteStatus"
-            >
-              [ tap to play ]
-            </text>
           </svg>
         </div>
 
@@ -898,20 +863,7 @@
 
         <!-- Audio element — update src when ready -->
         <!-- <audio id="audio" src="../assets/audio/morgan.mp3"></audio> -->
-        <audio id="audio" src=""></audio>
-      </div>
-
-      <!-- Optional written note from the friend -->
-      <div class="written-note">
-        <span class="note-from">// a note from Morgan //</span>
-        [A short written note can go here if Morgan wants to add one — a
-        sentence, a quote, whatever feels right.]
-      </div>
-
-      <!-- Tiny classified nod — subtle, one line -->
-      <div class="classified-whisper">
-        <span>transmission ref: morgan — op-nelli-2025</span>
-        <span class="tiny-stamp">for her ears only</span>
+        <audio id="audio" src="../assets/audio/morgan.mp3"></audio>
       </div>
     </div>
 
