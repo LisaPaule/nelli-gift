@@ -17,11 +17,11 @@ const ASSETS = [
   "./icon-512.png",
 
   // Friend pages — add each new page here as you create it
-  "./pages/anna.html",
-  "./pages/ben.html",
+  "./pages/hannah.html",
+  "./pages/ira.html",
+  "./pages/lisa.html",
   "./pages/morgan.html",
-  // "./pages/sophie.html",
-  // "./pages/[name].html",
+  "./pages/pranav.html",
 ];
 
 // Install: pre-cache everything
