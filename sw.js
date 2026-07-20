@@ -5,8 +5,7 @@
  * offline forever. Bump CACHE_VERSION whenever you push an update
  * to force browsers to re-download fresh content.
  */
-
-const CACHE_VERSION = "nelli-v1";
+const CACHE_VERSION = "nelli-v3";
 
 const ASSETS = [
   "./",
@@ -15,16 +14,23 @@ const ASSETS = [
   "./manifest.json",
   "./icon-180.png",
   "./icon-512.png",
-
-  // Friend pages — add each new page here as you create it
   "./pages/hannah.html",
   "./pages/ira.html",
   "./pages/lisa.html",
   "./pages/morgan.html",
   "./pages/pranav.html",
+  "./pages/playlist.html",
+  "./assets/audio/hannah.m4a",
+  "./assets/audio/ira.mp3",
+  "./assets/audio/morgan.mp3",
+  "./assets/audio/pranav.m4a",
+  "./assets/audio/song-lisa.mp3",
+  "./assets/audio/song-hannah.mp3",
+  "./assets/audio/song-ira.mp3",
+  "./assets/audio/song-morgan.mp3",
+  "./assets/audio/song-pranav.mp3",
 ];
 
-// Install: pre-cache everything
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_VERSION).then((cache) => cache.addAll(ASSETS))
@@ -32,7 +38,6 @@ self.addEventListener("install", (event) => {
   self.skipWaiting();
 });
 
-// Activate: clear old caches
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
@@ -46,10 +51,24 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// Fetch: cache-first, fall back to network
-// Audio and photos are cached on first play/view automatically
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+
+  if (event.request.url.match(/\.(mp3|m4a|ogg)$/)) {
+    event.respondWith(
+      caches.open(CACHE_VERSION).then((cache) =>
+        cache.match(event.request).then((cached) => {
+          if (cached) return cached;
+          return fetch(event.request).then((response) => {
+            cache.put(event.request, response.clone());
+            return response;
+          });
+        })
+      )
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
